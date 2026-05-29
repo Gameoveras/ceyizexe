@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Çeyiz.exe v2 | Mesleğine Göre Çeyiz Algoritması</title>
+  <meta name="description" content="Mesleğini seç, mini testi çöz, Çeyiz.exe sana mizahi çeyiz paketi, Kayınvalide DLC, şans çarkı ve rozetler oluştursun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow bg-a"></div>
+  <div class="bg-glow bg-b"></div>
+  <main class="app">
+    <section class="hero card">
+      <div class="badge">💍 v2.0 • Kayınvalide DLC • Şans Çarkı</div>
+      <h1>Çeyiz.exe</h1>
+      <p>Mesleğini seç, mini testi çöz; algoritma sana kaderindeki çeyiz paketini, rozetlerini, ideal eşleşmeni ve aile boss seviyeni çıkarsın.</p>
+      <button id="startBtn" class="primary">Algoritmayı Başlat</button>
+    </section>
+
+    <section id="gameCard" class="card game hidden">
+      <div class="progress-wrap">
+        <div class="progress-info"><span id="stepLabel">Adım 1/7</span><span id="progressText">%0</span></div>
+        <div class="progress"><span id="progressBar"></span></div>
+      </div>
+      <div id="questionBox" class="question-box"></div>
+      <div id="optionsBox" class="options-box"></div>
+      <div class="nav-row">
+        <button id="backBtn" class="ghost">Geri</button>
+        <button id="randomBtn" class="ghost">🎲 Rastgele cevapla</button>
+      </div>
+    </section>
+
+    <section id="loadingCard" class="card loading hidden">
+      <div class="terminal">
+        <div class="terminal-head"><span></span><span></span><span></span></div>
+        <pre id="terminalText"></pre>
+      </div>
+    </section>
+
+    <section id="resultCard" class="card result hidden">
+      <div id="shareCard" class="share-card">
+        <div class="result-top">
+          <div><span class="mini">Çeyiz.exe v2 sonucu</span><h2 id="resultTitle"></h2></div>
+          <div id="scoreBubble" class="score-bubble"></div>
+        </div>
+        <p id="resultSubtitle" class="subtitle"></p>
+        <div id="bossBox" class="boss-box"></div>
+        <div class="stats" id="statsBox"></div>
+        <div class="badge-row" id="badgesBox"></div>
+        <div class="grid-2">
+          <div><h3>Çeyiz Paketin</h3><ul id="itemsList"></ul></div>
+          <div><h3>Eksikler</h3><ul id="missingList"></ul></div>
+        </div>
+        <div class="ai-box"><h3>🤖 ÇeyizGPT Analizi</h3><p id="aiAnalysis"></p></div>
+        <div class="match-box"><h3>İdeal eşleşme mesleğin</h3><div id="matchResult"></div></div>
+        <div class="compat-box"><h3>🧪 Evlilik Stres Testi</h3><div id="compatResult"></div></div>
+        <div class="market"><h3>🛒 Çeyiz Marketi</h3><div id="marketBox" class="market-grid"></div></div>
+        <div class="challenge"><span>Meydan okuma kodun</span><b id="challengeCode"></b></div>
+        <p class="watermark">ceyiz.exe • mesleğini seç, kaderindeki çeyizi öğren</p>
+      </div>
+      <div class="wheel-panel">
+        <h3>🎰 Kader Çarkı</h3>
+        <div id="wheel" class="wheel"><span>ÇEVİR</span></div>
+        <button id="spinBtn" class="secondary">Kaderi Döndür</button>
+        <p id="wheelResult" class="wheel-result">Kayınvalide DLC beklemede...</p>
+      </div>
+      <div class="actions">
+        <button id="copyBtn" class="primary">Sonucu Kopyala</button>
+        <button id="downloadBtn" class="secondary">Kartı PNG İndir</button>
+        <button id="restartBtn" class="ghost">Yeniden Dene</button>
+      </div>
+    </section>
+  </main>
+  <div id="toast" class="toast hidden">Kopyalandı ✅</div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="app.js"></script>
+</body>
+</html>
